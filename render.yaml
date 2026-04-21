@@ -2,8 +2,11 @@ services:
   - type: web
     name: smiley-movies
     env: node
+    rootDir: .
     buildCommand: npm install
     startCommand: npm start
     envVars:
       - key: NODE_VERSION
         value: 18.x
+      - key: NODE_ENV
+        value: production
